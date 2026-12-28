@@ -2,6 +2,9 @@
 import json, os, re, time, types, urllib.error, urllib.request, zipfile
 B = types.ModuleType('kit'); exec(compile(zipfile.ZipFile('kit.zip').read('backup.py').decode(), 'kit_backup.py', 'exec'), B.__dict__)
 MODELS = []
+ask0, check0 = B.ask, B.check
+B.ask = lambda m, p: ask0(m, p + ' The title and caption must be literally true and complete.')
+B.check = lambda d, c: [r.setdefault('kind', 'dot') for x in d.get('scenes') or [] for r in x.get('routes', [])] and False or check0(d, c)
 def call(path, body=None):
     r = urllib.request.Request(B.API + path, data=json.dumps(body).encode() if body else None, headers={'x-goog-api-key': os.environ['GEMINI_API_KEY'], 'content-type': 'application/json'})
     return json.load(urllib.request.urlopen(r, timeout=240))
