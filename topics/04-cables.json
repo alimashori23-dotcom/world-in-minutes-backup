@@ -1,0 +1,242 @@
+{
+ "id": "04-cables",
+ "title": "The Internet Is Not in the Cloud. It's Here.",
+ "caption": "Almost all international internet traffic runs through cables on the ocean floor. Did you think it was satellites?\n\n#shorts #internet #technology #ocean #explained #facts",
+ "scenes": [
+  {
+   "visual": "custom:phone",
+   "say": "This video probably didn't reach you through space. It may have crossed the bottom of an ocean."
+  },
+  {
+   "visual": "globe",
+   "say": "Almost all data between continents travels through cables lying on the sea floor. Not satellites.",
+   "from": [
+    -60,
+    30
+   ],
+   "to": [
+    -15,
+    28
+   ],
+   "zoom": [
+    1,
+    1.2
+   ],
+   "routes": [
+    {
+     "pts": [
+      [
+       -74,
+       40.5
+      ],
+      [
+       -50,
+       44
+      ],
+      [
+       -25,
+       49
+      ],
+      [
+       -5.5,
+       50
+      ]
+     ]
+    },
+    {
+     "pts": [
+      [
+       -74,
+       40
+      ],
+      [
+       -50,
+       38
+      ],
+      [
+       -25,
+       39
+      ],
+      [
+       -9.3,
+       38.7
+      ]
+     ],
+     "at": 0.5,
+     "ph": 0.3
+    },
+    {
+     "pts": [
+      [
+       -80,
+       26
+      ],
+      [
+       -60,
+       28
+      ],
+      [
+       -40,
+       33
+      ],
+      [
+       -9,
+       38
+      ]
+     ],
+     "at": 0.8,
+     "ph": 0.6
+    },
+    {
+     "pts": [
+      [
+       -38,
+       -4
+      ],
+      [
+       -28,
+       4
+      ],
+      [
+       -20,
+       18
+      ],
+      [
+       -9,
+       37
+      ]
+     ],
+     "at": 1.1,
+     "ph": 0.1
+    },
+    {
+     "pts": [
+      [
+       3,
+       6
+      ],
+      [
+       -8,
+       2
+      ],
+      [
+       -20,
+       14
+      ],
+      [
+       -12,
+       34
+      ],
+      [
+       -6,
+       49.5
+      ]
+     ],
+     "at": 1.4,
+     "ph": 0.8
+    }
+   ]
+  },
+  {
+   "visual": "number",
+   "say": "Together, they're about one and a half million kilometers long. That could wrap around the Earth more than thirty times.",
+   "value": 1500000,
+   "suffix": " km",
+   "label": "of undersea cable"
+  },
+  {
+   "visual": "custom:cable",
+   "say": "And most of each cable is just protection. The part that carries your data is glass, about as thin as a hair.",
+   "tag": "Inside a deep sea cable"
+  },
+  {
+   "visual": "custom:light",
+   "say": "Your message becomes pulses of light, and crosses the Atlantic in about thirty milliseconds."
+  },
+  {
+   "visual": "map",
+   "say": "They break between one and two hundred times a year. Usually it's not sharks. It's fishing nets and ship anchors.",
+   "boom": true,
+   "from": [
+    -30,
+    42,
+    95
+   ],
+   "to": [
+    -15,
+    48,
+    48
+   ],
+   "routes": [
+    {
+     "pts": [
+      [
+       -74,
+       40.5
+      ],
+      [
+       -50,
+       44
+      ],
+      [
+       -25,
+       49
+      ],
+      [
+       -5.5,
+       50
+      ]
+     ],
+     "kind": "dot",
+     "n": 7,
+     "solid": true,
+     "glow": true,
+     "col": "hot",
+     "speed": 0.3
+    },
+    {
+     "pts": [
+      [
+       -74,
+       40
+      ],
+      [
+       -50,
+       38
+      ],
+      [
+       -25,
+       39
+      ],
+      [
+       -9.3,
+       38.7
+      ]
+     ],
+     "kind": "dot",
+     "n": 7,
+     "solid": true,
+     "glow": true,
+     "col": "hot",
+     "speed": 0.3
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -14,
+      49.7
+     ],
+     "label": "Cable cut",
+     "t": 1
+    }
+   ]
+  },
+  {
+   "visual": "custom:repair",
+   "say": "Then a repair ship sails out, pulls the cable up from the deep, and joins it back together. By hand.",
+   "tag": "Cable repair ship"
+  }
+ ],
+ "topic": "technology"
+}

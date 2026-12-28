@@ -1,0 +1,315 @@
+{
+ "id": "06-malacca",
+ "title": "The Tiny Strait the World Depends On",
+ "caption": "A gap less than 3 km wide carries a huge share of world trade. Which chokepoint should we explain next?\n\n#shorts #geography #geopolitics #economy #maps #explained",
+ "scenes": [
+  {
+   "visual": "map",
+   "say": "At its narrowest, this gap is less than three kilometers wide. And a huge part of the world economy squeezes through it.",
+   "from": [
+    103.2,
+    1.6,
+    7
+   ],
+   "to": [
+    102,
+    3,
+    26
+   ],
+   "tilt": 18,
+   "routes": [
+    {
+     "pts": [
+      [
+       97.5,
+       5.6
+      ],
+      [
+       100.5,
+       3.2
+      ],
+      [
+       102.6,
+       1.7
+      ],
+      [
+       103.7,
+       1.15
+      ],
+      [
+       104.6,
+       1.4
+      ],
+      [
+       108,
+       6
+      ]
+     ],
+     "kind": "ship",
+     "n": 7,
+     "col": "hot",
+     "solid": true,
+     "glow": true,
+     "speed": 0.06
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      103.6,
+      1.12
+     ],
+     "label": "2.8 km",
+     "t": 0.4
+    }
+   ]
+  },
+  {
+   "visual": "map",
+   "say": "It's the Strait of Malacca, between Malaysia and Indonesia, with Singapore at the end.",
+   "from": [
+    103,
+    3,
+    34
+   ],
+   "to": [
+    104,
+    2,
+    26
+   ],
+   "highlight": [
+    "Malaysia",
+    "Indonesia"
+   ],
+   "pins": [
+    {
+     "at": [
+      103.8,
+      1.3
+     ],
+     "label": "Singapore",
+     "t": 1.8
+    }
+   ]
+  },
+  {
+   "visual": "map",
+   "say": "It's the shortest sea route between the Indian Ocean and the Pacific. Oil goes east. Factory goods go west.",
+   "from": [
+    95,
+    8,
+    70
+   ],
+   "to": [
+    98,
+    12,
+    80
+   ],
+   "routes": [
+    {
+     "pts": [
+      [
+       72,
+       6
+      ],
+      [
+       80,
+       5.2
+      ],
+      [
+       92,
+       6
+      ],
+      [
+       97.5,
+       5.6
+      ],
+      [
+       100.5,
+       3.2
+      ],
+      [
+       102.6,
+       1.7
+      ],
+      [
+       103.7,
+       1.15
+      ],
+      [
+       104.6,
+       1.4
+      ],
+      [
+       108,
+       6
+      ],
+      [
+       112,
+       12
+      ],
+      [
+       118,
+       20
+      ],
+      [
+       122,
+       26
+      ]
+     ],
+     "kind": "ship",
+     "n": 9,
+     "col": "hot",
+     "solid": true,
+     "glow": true,
+     "speed": 0.05
+    }
+   ]
+  },
+  {
+   "visual": "compare",
+   "say": "Roughly a quarter of all goods traded in the world pass through here.",
+   "title": "World traded goods",
+   "items": [
+    {
+     "label": "Other routes",
+     "value": 75,
+     "display": "~75%"
+    },
+    {
+     "label": "Malacca",
+     "value": 25,
+     "display": "~25%",
+     "hot": true
+    }
+   ]
+  },
+  {
+   "visual": "globe",
+   "say": "China, Japan, and South Korea all depend on it for energy. Chinese leaders even had a name for it. The Malacca Dilemma.",
+   "from": [
+    100,
+    10
+   ],
+   "to": [
+    118,
+    28
+   ],
+   "zoom": [
+    1.1,
+    1.35
+   ],
+   "highlight": [
+    "China",
+    "Japan",
+    "South Korea"
+   ],
+   "pins": [
+    {
+     "at": [
+      102,
+      2.3
+     ],
+     "label": "Malacca",
+     "t": 0.4
+    }
+   ]
+  },
+  {
+   "visual": "map",
+   "say": "If it closed, ships would have to go around, through Indonesia's other straits. That's days longer, and more expensive for everyone.",
+   "boom": true,
+   "from": [
+    104,
+    2,
+    34
+   ],
+   "to": [
+    108,
+    2,
+    56
+   ],
+   "routes": [
+    {
+     "pts": [
+      [
+       80,
+       4
+      ],
+      [
+       92,
+       0
+      ],
+      [
+       101,
+       -7
+      ],
+      [
+       110,
+       -10
+      ],
+      [
+       115.7,
+       -9
+      ],
+      [
+       116.5,
+       -4
+      ],
+      [
+       119,
+       2
+      ],
+      [
+       120,
+       8
+      ],
+      [
+       118.5,
+       14
+      ],
+      [
+       119,
+       20
+      ]
+     ],
+     "kind": "ship",
+     "n": 7,
+     "col": "red",
+     "solid": true,
+     "glow": true,
+     "speed": 0.05
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      101,
+      2.8
+     ],
+     "label": "Closed",
+     "t": 0.2
+    },
+    {
+     "at": [
+      115.8,
+      -8.7
+     ],
+     "label": "Lombok Strait",
+     "t": 1.6
+    }
+   ]
+  },
+  {
+   "visual": "card",
+   "say": "One narrow gap. And billions of people depend on it.",
+   "lines": [
+    "One gap.",
+    "Billions of",
+    "people."
+   ],
+   "hot": 0
+  }
+ ],
+ "topic": "geopolitics"
+}

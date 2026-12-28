@@ -1,0 +1,79 @@
+{
+ "id": "02-blackhole",
+ "title": "What Happens If You Fall Into a Black Hole?",
+ "caption": "You would cross the point of no return. Your friends would never see it happen. Would you look back?\n\n#shorts #space #blackhole #science #universe #explained",
+ "scenes": [
+  {
+   "visual": "blackhole",
+   "say": "If you fell into a black hole, your friends would never see you go in.",
+   "zoom": [
+    0.9,
+    1.25
+   ],
+   "astronaut": true
+  },
+  {
+   "visual": "custom:horizon",
+   "say": "This edge is called the event horizon. Past it, not even light is fast enough to escape.",
+   "tag": "Event horizon"
+  },
+  {
+   "visual": "blackhole",
+   "say": "From far away, you'd seem to slow down, turn red, and fade out, just before the edge.",
+   "zoom": [
+    1.1,
+    1.3
+   ],
+   "astronaut": true,
+   "redshift": 1,
+   "tag": "What your friends see"
+  },
+  {
+   "visual": "custom:clocks",
+   "say": "That's because gravity this strong slows down time, as seen from outside."
+  },
+  {
+   "visual": "custom:spaghetti",
+   "say": "For you, it's worse. Gravity pulls your feet harder than your head, and stretches you like pasta.",
+   "tag": "What you feel",
+   "boom": true
+  },
+  {
+   "visual": "card",
+   "say": "Scientists really call it spaghettification.",
+   "lines": [
+    "Spaghetti-",
+    "fication"
+   ],
+   "hot": 1
+  },
+  {
+   "visual": "compare",
+   "say": "But size changes everything. In a small black hole, you'd be torn apart before the edge. In a supermassive one, you could cross it and feel nothing.",
+   "title": "Mass, in Suns (not to scale)",
+   "items": [
+    {
+     "label": "Stellar",
+     "value": 1.2,
+     "display": "~10"
+    },
+    {
+     "label": "Supermassive",
+     "value": 10,
+     "display": "Millions+",
+     "hot": true
+    }
+   ]
+  },
+  {
+   "visual": "blackhole",
+   "say": "And once you're inside, every possible path leads to the center.",
+   "zoom": [
+    1.3,
+    4.6
+   ],
+   "boom": true
+  }
+ ],
+ "topic": "space"
+}

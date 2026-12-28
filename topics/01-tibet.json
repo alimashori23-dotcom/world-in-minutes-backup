@@ -1,0 +1,373 @@
+{
+ "id": "01-tibet",
+ "title": "Why Planes Avoid Flying Over Tibet",
+ "caption": "The sky over Tibet is almost empty, and the reason is hiding in your oxygen mask. Would you fly this route?\n\n#shorts #geography #aviation #tibet #explained #facts",
+ "scenes": [
+  {
+   "visual": "map",
+   "from": [
+    88,
+    30,
+    95
+   ],
+   "to": [
+    88,
+    32,
+    70
+   ],
+   "tilt": 24,
+   "zone": [
+    [
+     79,
+     34.5
+    ],
+    [
+     84,
+     36
+    ],
+    [
+     92,
+     36
+    ],
+    [
+     99,
+     35.5
+    ],
+    [
+     101,
+     31
+    ],
+    [
+     96,
+     28.8
+    ],
+    [
+     90,
+     28.2
+    ],
+    [
+     84,
+     29.2
+    ],
+    [
+     80,
+     31.5
+    ]
+   ],
+   "zoneLabel": "TIBET",
+   "zoneAt": 0.1,
+   "routes": [
+    {
+     "pts": [
+      [
+       50,
+       38
+      ],
+      [
+       70,
+       42
+      ],
+      [
+       90,
+       44
+      ],
+      [
+       112,
+       42
+      ],
+      [
+       130,
+       36
+      ]
+     ],
+     "n": 5
+    },
+    {
+     "pts": [
+      [
+       52,
+       26
+      ],
+      [
+       68,
+       25
+      ],
+      [
+       80,
+       20
+      ],
+      [
+       95,
+       16
+      ],
+      [
+       110,
+       8
+      ]
+     ],
+     "n": 5
+    },
+    {
+     "pts": [
+      [
+       60,
+       48
+      ],
+      [
+       80,
+       50
+      ],
+      [
+       100,
+       50
+      ],
+      [
+       125,
+       44
+      ]
+     ],
+     "n": 4
+    },
+    {
+     "pts": [
+      [
+       77,
+       28
+      ],
+      [
+       86,
+       24.5
+      ],
+      [
+       96,
+       23
+      ],
+      [
+       106,
+       25
+      ],
+      [
+       118,
+       31
+      ]
+     ],
+     "n": 4
+    },
+    {
+     "pts": [
+      [
+       104,
+       8
+      ],
+      [
+       108,
+       20
+      ],
+      [
+       112,
+       30
+      ],
+      [
+       116,
+       42
+      ]
+     ],
+     "n": 4
+    }
+   ],
+   "say": "Almost no passenger planes fly over this part of the world. And it's not because of a war."
+  },
+  {
+   "visual": "globe",
+   "from": [
+    60,
+    15
+   ],
+   "to": [
+    88,
+    31
+   ],
+   "zoom": [
+    0.95,
+    1.35
+   ],
+   "highlight": [],
+   "pins": [
+    {
+     "at": [
+      88,
+      32
+     ],
+     "label": "Tibetan Plateau",
+     "t": 0.5
+    }
+   ],
+   "say": "This is the Tibetan Plateau, the highest and largest plateau on Earth."
+  },
+  {
+   "visual": "compare",
+   "title": "Height above sea level",
+   "items": [
+    {
+     "label": "Empire State",
+     "value": 443,
+     "display": "443 m"
+    },
+    {
+     "label": "Mont Blanc",
+     "value": 4806,
+     "display": "4,806 m"
+    },
+    {
+     "label": "Tibet average",
+     "value": 4500,
+     "display": "4,500 m",
+     "hot": true
+    }
+   ],
+   "say": "On average, the ground here is four and a half kilometers high. That's almost the top of Mont Blanc, but flat, and about four times the size of France."
+  },
+  {
+   "visual": "custom:cabin",
+   "tag": "Cabin loses pressure",
+   "boom": true,
+   "say": "Now imagine your plane suddenly loses cabin pressure. Oxygen masks drop."
+  },
+  {
+   "visual": "number",
+   "from": 60,
+   "value": 15,
+   "prefix": "~",
+   "suffix": " min",
+   "label": "of passenger oxygen",
+   "say": "But on many jets, those masks only last about fifteen minutes."
+  },
+  {
+   "visual": "custom:descent",
+   "tag": "Normal emergency",
+   "say": "So pilots have to dive, fast, down to about three thousand meters, where you can breathe normally."
+  },
+  {
+   "visual": "custom:blocked",
+   "tag": "Over Tibet",
+   "boom": true,
+   "say": "Over Tibet, you can't. The ground itself is higher than the safe altitude."
+  },
+  {
+   "visual": "map",
+   "from": [
+    88,
+    32,
+    40
+   ],
+   "to": [
+    90,
+    31,
+    62
+   ],
+   "tilt": 34,
+   "zone": [
+    [
+     79,
+     34.5
+    ],
+    [
+     84,
+     36
+    ],
+    [
+     92,
+     36
+    ],
+    [
+     99,
+     35.5
+    ],
+    [
+     101,
+     31
+    ],
+    [
+     96,
+     28.8
+    ],
+    [
+     90,
+     28.2
+    ],
+    [
+     84,
+     29.2
+    ],
+    [
+     80,
+     31.5
+    ]
+   ],
+   "zoneLabel": "TIBET",
+   "zoneAt": 0,
+   "routes": [
+    {
+     "pts": [
+      [
+       66,
+       33
+      ],
+      [
+       76,
+       40
+      ],
+      [
+       90,
+       41.5
+      ],
+      [
+       104,
+       39
+      ],
+      [
+       116,
+       34
+      ]
+     ],
+     "n": 4,
+     "col": "hot",
+     "solid": true,
+     "glow": true,
+     "at": 0.3
+    },
+    {
+     "pts": [
+      [
+       66,
+       29
+      ],
+      [
+       78,
+       25.5
+      ],
+      [
+       90,
+       24
+      ],
+      [
+       103,
+       25
+      ],
+      [
+       116,
+       29
+      ]
+     ],
+     "n": 4,
+     "col": "hot",
+     "solid": true,
+     "glow": true,
+     "at": 0.6
+    }
+   ],
+   "say": "Some flights do cross it, with extra oxygen and planned escape routes. But most airlines simply go around."
+  }
+ ],
+ "topic": "geography"
+}

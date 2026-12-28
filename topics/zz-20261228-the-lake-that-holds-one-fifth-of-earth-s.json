@@ -1,0 +1,194 @@
+{
+ "id": "zz-20261228-the-lake-that-holds-one-fifth-of-earth-s",
+ "title": "The Lake That Holds One Fifth of Earth's Water",
+ "caption": "One ancient lake holds one fifth of all liquid fresh water on Earth. Have you ever heard of Lake Baikal?\n\n#shorts #geography #science #nature #lakes",
+ "scenes": [
+  {
+   "visual": "map",
+   "tag": "Lake Baikal",
+   "say": "One lake holds one fifth of Earth's liquid fresh water.",
+   "from": [
+    100,
+    50,
+    40
+   ],
+   "to": [
+    108,
+    53,
+    12
+   ],
+   "pins": [
+    {
+     "at": [
+      107.6,
+      53.5
+     ],
+     "label": "Lake Baikal",
+     "t": 0.4
+    }
+   ]
+  },
+  {
+   "visual": "globe",
+   "tag": "Location",
+   "say": "It is Lake Baikal, hidden deep inside Siberia in Russia.",
+   "from": [
+    60,
+    50
+   ],
+   "to": [
+    105,
+    55
+   ],
+   "zoom": [
+    1,
+    1.4
+   ],
+   "highlight": [
+    "Russia"
+   ],
+   "pins": [
+    {
+     "at": [
+      107.6,
+      53.5
+     ],
+     "label": "Lake Baikal",
+     "t": 0.8
+    }
+   ]
+  },
+  {
+   "visual": "compare",
+   "say": "That is more water than all five North American Great Lakes combined.",
+   "title": "Freshwater Volume",
+   "items": [
+    {
+     "label": "5 Great Lakes",
+     "value": 22600,
+     "display": "~22,600 km\u00b3"
+    },
+    {
+     "label": "Lake Baikal",
+     "value": 23600,
+     "display": "~23,600 km\u00b3",
+     "hot": true
+    }
+   ]
+  },
+  {
+   "visual": "dive",
+   "say": "It is also the deepest lake in the world, plunging down about sixteen hundred meters.",
+   "from": 0,
+   "to": 1642,
+   "marks": [
+    {
+     "m": 200,
+     "label": "Sunlight Limit"
+    },
+    {
+     "m": 740,
+     "label": "Average Depth"
+    },
+    {
+     "m": 1642,
+     "label": "Deepest Point"
+    }
+   ],
+   "pace": "normal"
+  },
+  {
+   "visual": "number",
+   "tag": "Age",
+   "say": "Lake Baikal is about twenty-five million years old, making it the oldest lake on Earth.",
+   "value": 25000000,
+   "from": 0,
+   "suffix": " years",
+   "label": "Estimated Age",
+   "decimals": 0
+  },
+  {
+   "visual": "map",
+   "tag": "Tectonics",
+   "say": "The lake sits in a giant rift valley where the continent is slowly pulling apart.",
+   "from": [
+    95,
+    50,
+    30
+   ],
+   "to": [
+    115,
+    56,
+    20
+   ],
+   "routes": [
+    {
+     "pts": [
+      [
+       100,
+       50
+      ],
+      [
+       105,
+       52
+      ],
+      [
+       110,
+       55
+      ],
+      [
+       115,
+       58
+      ]
+     ],
+     "kind": "arrow",
+     "n": 4,
+     "col": "hot",
+     "solid": true,
+     "glow": true,
+     "speed": 0.04
+    }
+   ]
+  },
+  {
+   "visual": "card",
+   "tag": "Ecosystem",
+   "say": "Thousands of unique species live here, found nowhere else on the planet.",
+   "lines": [
+    "80% of species",
+    "are found",
+    "nowhere else"
+   ],
+   "hot": 0
+  },
+  {
+   "visual": "globe",
+   "tag": "Lake Baikal",
+   "say": "And yet, most people never realize that one lake holds one fifth of Earth's liquid fresh water.",
+   "boom": true,
+   "from": [
+    105,
+    55
+   ],
+   "to": [
+    107.6,
+    53.5
+   ],
+   "zoom": [
+    1.4,
+    2.2
+   ],
+   "pins": [
+    {
+     "at": [
+      107.6,
+      53.5
+     ],
+     "label": "Lake Baikal",
+     "t": 0.3
+    }
+   ]
+  }
+ ],
+ "topic": "geography"
+}

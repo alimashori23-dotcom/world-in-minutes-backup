@@ -1,0 +1,67 @@
+[
+ {
+  "id": "zz-20261228-the-lake-that-holds-one-fifth-of-earth-s",
+  "title": "The Lake That Holds One Fifth of Earth's Water",
+  "caption": "One ancient lake holds one fifth of all liquid fresh water on Earth. Have you ever heard of Lake Baikal?\n\n#shorts #geography #science #nature #lakes",
+  "duration": 35.55,
+  "topic": "geography",
+  "scenes": [
+   {
+    "n": 1,
+    "from": 0,
+    "to": 3.28,
+    "visual": "map",
+    "say": "One lake holds one fifth of Earth's liquid fresh water."
+   },
+   {
+    "n": 2,
+    "from": 3.28,
+    "to": 6.86,
+    "visual": "globe",
+    "say": "It is Lake Baikal, hidden deep inside Siberia in Russia."
+   },
+   {
+    "n": 3,
+    "from": 6.86,
+    "to": 10.76,
+    "visual": "compare",
+    "say": "That is more water than all five North American Great Lakes combined."
+   },
+   {
+    "n": 4,
+    "from": 10.76,
+    "to": 15.8,
+    "visual": "dive",
+    "say": "It is also the deepest lake in the world, plunging down about sixteen hundred meters."
+   },
+   {
+    "n": 5,
+    "from": 15.8,
+    "to": 20.89,
+    "visual": "number",
+    "say": "Lake Baikal is about twenty-five million years old, making it the oldest lake on Earth."
+   },
+   {
+    "n": 6,
+    "from": 20.89,
+    "to": 25.44,
+    "visual": "map",
+    "say": "The lake sits in a giant rift valley where the continent is slowly pulling apart."
+   },
+   {
+    "n": 7,
+    "from": 25.44,
+    "to": 29.56,
+    "visual": "card",
+    "say": "Thousands of unique species live here, found nowhere else on the planet."
+   },
+   {
+    "n": 8,
+    "from": 29.56,
+    "to": 35.55,
+    "visual": "globe",
+    "say": "And yet, most people never realize that one lake holds one fifth of Earth's liquid fresh water."
+   }
+  ]
+ }
+]

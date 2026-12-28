@@ -1,0 +1,73 @@
+{
+ "id": "05-sun",
+ "title": "What If the Sun Vanished Right Now?",
+ "caption": "For the first 8 minutes, you would have no idea. What would you do with them?\n\n#shorts #space #whatif #sun #science #explained",
+ "scenes": [
+  {
+   "visual": "solar",
+   "say": "If the Sun vanished right now, you wouldn't notice. Not for eight minutes.",
+   "sunOffAt": 1.4,
+   "lag": 30
+  },
+  {
+   "visual": "custom:light8",
+   "say": "Sunlight takes about eight minutes and twenty seconds to reach us. So you'd still see it, shining in the sky.",
+   "tag": "Light still on its way"
+  },
+  {
+   "visual": "solar",
+   "say": "Gravity travels at that same speed. So Earth would keep circling an empty point, then fly off in a straight line.",
+   "sunOffAt": 0.4,
+   "lag": 2.2,
+   "boom": true
+  },
+  {
+   "visual": "number",
+   "say": "And it would be moving at thirty kilometers every second.",
+   "value": 107000,
+   "suffix": " km/h",
+   "label": "Earth's speed"
+  },
+  {
+   "visual": "globe",
+   "say": "Then, darkness. Everywhere, at once. Even the Moon would go black.",
+   "from": [
+    60,
+    20
+   ],
+   "to": [
+    100,
+    15
+   ],
+   "night": 1.1,
+   "zoom": [
+    1,
+    0.9
+   ]
+  },
+  {
+   "visual": "custom:cold",
+   "say": "Within about a week, the average surface would drop below minus eighteen degrees Celsius. Within a year, around minus seventy.",
+   "tag": "Average temperature"
+  },
+  {
+   "visual": "custom:ice",
+   "say": "The oceans would freeze from the top. But that ice would act like a blanket, keeping the deep water liquid for a very long time."
+  },
+  {
+   "visual": "dive",
+   "say": "So down there, around hot volcanic vents, life could simply carry on. Without a Sun.",
+   "from": 1500,
+   "to": 2600,
+   "marks": [
+    {
+     "m": 2500,
+     "label": "Hot vents"
+    }
+   ],
+   "px": 0.5,
+   "dark": 2000
+  }
+ ],
+ "topic": "space"
+}

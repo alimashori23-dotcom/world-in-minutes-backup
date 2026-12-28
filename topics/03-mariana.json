@@ -1,0 +1,147 @@
+{
+ "id": "03-mariana",
+ "title": "How Deep Is the Mariana Trench, Really?",
+ "caption": "Everest would vanish in here with 2 km of water left above it. What do you think is still down there?\n\n#shorts #ocean #deepsea #marianatrench #science #explained",
+ "scenes": [
+  {
+   "visual": "custom:everest",
+   "say": "If you dropped Mount Everest into this trench, it would disappear. With two kilometers of water still above the peak."
+  },
+  {
+   "visual": "map",
+   "say": "This is the Mariana Trench, in the western Pacific. The deepest place in any ocean.",
+   "from": [
+    135,
+    18,
+    75
+   ],
+   "to": [
+    142,
+    13,
+    34
+   ],
+   "zone": [
+    [
+     147,
+     24
+    ],
+    [
+     148.4,
+     20
+    ],
+    [
+     147.8,
+     15
+    ],
+    [
+     144.5,
+     11.8
+    ],
+    [
+     141.5,
+     10.6
+    ],
+    [
+     141.3,
+     11.6
+    ],
+    [
+     143.8,
+     13
+    ],
+    [
+     146.2,
+     16
+    ],
+    [
+     146.6,
+     20
+    ],
+    [
+     145.8,
+     24
+    ]
+   ],
+   "zoneCol": "hot",
+   "pins": [
+    {
+     "at": [
+      142.2,
+      11.35
+     ],
+     "label": "Challenger Deep",
+     "t": 1.6
+    }
+   ]
+  },
+  {
+   "visual": "dive",
+   "say": "At two hundred meters, sunlight is almost gone. At thirty eight hundred, you pass the depth of the Titanic.",
+   "from": 150,
+   "to": 4000,
+   "marks": [
+    {
+     "m": 200,
+     "label": "200 m: twilight"
+    },
+    {
+     "m": 1000,
+     "label": "1,000 m: total darkness"
+    },
+    {
+     "m": 3800,
+     "label": "3,800 m: Titanic"
+    }
+   ],
+   "px": 0.55
+  },
+  {
+   "visual": "dive",
+   "say": "Keep going, and you reach the bottom, almost eleven kilometers down.",
+   "boom": true,
+   "from": 4000,
+   "to": 10935,
+   "marks": [
+    {
+     "m": 6000,
+     "label": "6,000 m: hadal zone"
+    },
+    {
+     "m": 8849,
+     "label": "8,849 m: height of Everest"
+    },
+    {
+     "m": 10935,
+     "label": "10,935 m: bottom"
+    }
+   ],
+   "px": 0.55
+  },
+  {
+   "visual": "number",
+   "say": "The water here presses down with over a thousand times the pressure at the surface.",
+   "value": 1000,
+   "suffix": "x",
+   "label": "surface pressure"
+  },
+  {
+   "visual": "custom:creature",
+   "say": "And yet, even at the very bottom, there's life. Tiny shrimp like creatures, swimming in the dark.",
+   "tag": "Amphipod"
+  },
+  {
+   "visual": "dive",
+   "say": "Two people first reached this place in nineteen sixty, nine years before anyone walked on the Moon.",
+   "from": 10200,
+   "to": 10935,
+   "marks": [
+    {
+     "m": 10935,
+     "label": "January 1960"
+    }
+   ],
+   "px": 0.55
+  }
+ ],
+ "topic": "ocean"
+}

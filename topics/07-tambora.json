@@ -1,0 +1,156 @@
+{
+ "id": "07-tambora",
+ "title": "The Year Summer Never Came",
+ "caption": "One volcano in Indonesia brought snow to America in June, and helped create Frankenstein. Did your school teach this?\n\n#shorts #history #volcano #science #facts #explained",
+ "scenes": [
+  {
+   "visual": "custom:snow",
+   "say": "In June of eighteen sixteen, it snowed in New England. That year, summer never really came.",
+   "tag": "June 1816"
+  },
+  {
+   "visual": "map",
+   "say": "The cause was on the other side of the planet. A volcano in Indonesia, called Tambora.",
+   "from": [
+    110,
+    5,
+    80
+   ],
+   "to": [
+    118,
+    -8,
+    22
+   ],
+   "highlight": [
+    "Indonesia"
+   ],
+   "pins": [
+    {
+     "at": [
+      118,
+      -8.25
+     ],
+     "label": "Mount Tambora",
+     "t": 1.2
+    }
+   ]
+  },
+  {
+   "visual": "custom:erupt",
+   "say": "In April eighteen fifteen, it exploded. It was the most powerful eruption in recorded history.",
+   "boom": true,
+   "tag": "April 1815"
+  },
+  {
+   "visual": "globe",
+   "say": "It threw so much sulfur into the upper atmosphere, that a thin veil spread around the whole world.",
+   "from": [
+    118,
+    -5
+   ],
+   "to": [
+    0,
+    20
+   ],
+   "zoom": [
+    1.1,
+    1
+   ],
+   "routes": [
+    {
+     "pts": [
+      [
+       118,
+       -8
+      ],
+      [
+       60,
+       0
+      ],
+      [
+       0,
+       5
+      ],
+      [
+       -60,
+       8
+      ]
+     ]
+    },
+    {
+     "pts": [
+      [
+       118,
+       -8
+      ],
+      [
+       70,
+       15
+      ],
+      [
+       10,
+       30
+      ],
+      [
+       -60,
+       38
+      ]
+     ],
+     "at": 0.5
+    },
+    {
+     "pts": [
+      [
+       118,
+       -8
+      ],
+      [
+       80,
+       -20
+      ],
+      [
+       20,
+       -28
+      ],
+      [
+       -50,
+       -30
+      ]
+     ],
+     "at": 0.8
+    }
+   ]
+  },
+  {
+   "visual": "custom:veil",
+   "say": "That veil reflected sunlight back to space, and cooled the planet by around half a degree Celsius."
+  },
+  {
+   "visual": "map",
+   "say": "It sounds tiny. But crops failed across Europe and North America. Food prices jumped, and people went hungry.",
+   "from": [
+    -20,
+    44,
+    110
+   ],
+   "to": [
+    2,
+    48,
+    60
+   ],
+   "highlight": [
+    "France",
+    "Germany",
+    "United Kingdom",
+    "Ireland",
+    "Switzerland"
+   ]
+  },
+  {
+   "visual": "custom:monster",
+   "say": "And in cold, stormy Switzerland, a teenager stuck indoors began writing a ghost story. Her name was Mary Shelley. The story was Frankenstein.",
+   "tag": "Lake Geneva, 1816"
+  }
+ ],
+ "topic": "history"
+}
